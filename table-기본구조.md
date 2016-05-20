@@ -1,7 +1,6 @@
-*** thead, tfood, summary는 필수요소는 아니다.
-*** caption, colgroub 필수요소
-
 ````
+### thead, tfood, summary는 필수요소는 아니다.
+caption, colgroub 필수요소
    <table>
         <caption></caption>
         <colgroup> 
