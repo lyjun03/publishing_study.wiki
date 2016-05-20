@@ -1,5 +1,12 @@
 ````
-    <table>
+   <table>
+        <caption></caption>
+        <colgroup> 
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+        </colgroup>
         <thead>
             <tr>
                 <th></th>
