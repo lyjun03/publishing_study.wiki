@@ -39,3 +39,4 @@
 * [[박스]]
 * [[max,min]]
 * [[margin, padding]]
+* [[border]]
