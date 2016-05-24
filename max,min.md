@@ -6,3 +6,4 @@
 ## max
 - max-width:1000px 1000px 이상만큼 늘어나지 않는다
 - max-height:200px max는 200px 이상으로 늘어나지 않는다
+* [[max-width, max-height 예제]]
