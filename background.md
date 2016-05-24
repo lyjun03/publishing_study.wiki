@@ -9,4 +9,4 @@
 - contain , cover(사이즈에 맞춰 조절)
 * background-attachment 배경을 고정
 
-* [[예제]]
+* [[백그라운드 예제]]
