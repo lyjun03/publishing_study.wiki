@@ -38,3 +38,4 @@
 * [[문법]]
 * [[박스]]
 * [[max,min]]
+* [[margin, padding]]
