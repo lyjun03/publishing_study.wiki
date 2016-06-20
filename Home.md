@@ -41,3 +41,6 @@
 * [[margin, padding]]
 * [[border]]
 * [[background]]
+
+##html설치
+*[[index에 들어가야할애들]]
